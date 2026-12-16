@@ -1,0 +1,4 @@
+interface:
+  display_name: "GameVerify"
+  short_description: "透過情境試算與跨系統對照，驗證遊戲規則並找出可重現的反例"
+  default_prompt: "使用 $game-verify 驗證指定遊戲規格，列出試算結果、規則缺口與可重現的反例。"
