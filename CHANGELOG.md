@@ -1,6 +1,6 @@
 # Changelog
 
-版號格式為 `vYYYY.MM.N`：發布的年、月，加上當月第幾次發布。
+版號格式為 `vYYYY.MM.DD.N`：發布的年、月、日，加上當天第幾次發布。
 
 ## Unreleased
 
