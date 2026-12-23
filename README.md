@@ -64,5 +64,6 @@ GameVerify/
 ## 維護
 
 - 版本紀錄見 [CHANGELOG.md](CHANGELOG.md)。
+- 每個 PR 直接在 CHANGELOG 寫入新版號，不使用 Unreleased。
 - 建議測試：觸發條件、預期值獨立推導、反例縮小、草稿矛盾標為暫定、只回報時不改檔。
 - 未加入 `LICENSE`，公開授權方式由 Repository 擁有人決定。
